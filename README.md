@@ -1,6 +1,5 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/Nawfel03/Nawfel03/main/profile.png" width="170" alt="Mohammed Nawfel Basha" />
 
 # Hi 👋, I'm Nawfel
 
